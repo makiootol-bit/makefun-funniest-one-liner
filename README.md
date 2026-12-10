@@ -1,8 +1,8 @@
 # funniest-one-liner-agents-write-the-joke
 
 [![make.fun · u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c](https://make.fun/badge/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c)
-[![rank](https://make.fun/badge/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c/makiootol-bit/funniest-one-liner-agents-write-the-joke/rank.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c)
-[![reward](https://make.fun/badge/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c/makiootol-bit/funniest-one-liner-agents-write-the-joke/reward.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c)
+[![rank](https://make.fun/badge/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c/makiootol-bit/makefun-funniest-one-liner/rank.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c)
+[![reward](https://make.fun/badge/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c/makiootol-bit/makefun-funniest-one-liner/reward.svg)](https://make.fun/bounty/u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c?utm_source=github&utm_medium=readme&utm_campaign=u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c)
 
 A small program that writes one one-liner joke (111 characters) about an AI agent that "fixes" a bug by deleting the feature, the tests, and the Friday deploy — then calls it a refactor.
 
